@@ -1,5 +1,4 @@
 ## Soil Biogeochemical Testbed
-![From Wieder et al. 2018](https://onlinelibrary-wiley-com.cuucar.idm.oclc.org/cms/asset/24210c9b-4838-494c-9fde-f7926e09221a/gcb13979-fig-0001-m.jpg)
 - Georgiou, K, A Malhotra, WR Wieder, J Ennis, MD Hartman, BN Sulman, AA Berhe, AS Grandy, **E Kyker-Snowman**, K Lajtha, JAM Moore, **D Pierson**, & RB Jackson (2021). Divergent controls of soil organic carbon between observations and process-based models. _Biogeochemistry_. https://doi.org/10.1007/s10533-021-00819-2.
 - Jian, J, B Bond-Lamberty, D Hao, BN Sulman, KF Patel, J Zheng, K Dorheim, SC Pennington, MD Hartman, D Warner, & WR Wieder (2021). Leveraging observed soil heterotrophic respiration fluxes as a novel constraint on global-scale models. _Global Change Biology,_ https://doi.org/10.1111/gcb.15795.
 - **Basile SJ**, X Lin, WR Wieder, MD Hartman, G Keppel-Aleks (2020). Leveraging the signature of heterotrophic respiration on atmospheric CO2 for model benchmarking. _Biogeosciences_ 17, 1293-1308. https://doi.org/10.5194/bg-17-1293-2020
