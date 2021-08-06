@@ -6,8 +6,12 @@
 - **Emily Kyker-Snowman** University of New Hampshire, MIMICS C-N Developer 
 - **Dan Muccio** University of Michigan, SIF GPP in the testbed
 - **Derek Pierson** Idaho State University, MIMICS at the Reynolds Creek CZO with MC parameter estimation.
+- **Kaveh Siah**, University of New Hampshire, MIMICS in permafrost
 - **Ben Sulman** Oak Ridge National Lab, CORPSE Developer
 - **Ying-Ping Wang** CSIRO, CASA Developer, developing vertically resolved MIMICS
 - **Will Wieder** - CU Boulder & NCAR,  MIMICS and testbed developer, soil modeling cheerleader.
+
+### Interested in working with the soil biogeochemical testbed or MIMICS model?  Contact Will 
+wwieder(at)ucar(dot)edu
 
 add more, but it would be nice to have photos, email addresses, etc. (more like a lab web site).
