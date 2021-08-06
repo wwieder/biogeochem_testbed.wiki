@@ -4,3 +4,5 @@
 - **Basile SJ**, X Lin, WR Wieder, MD Hartman, G Keppel-Aleks (2020). Leveraging the signature of heterotrophic respiration on atmospheric CO2 for model benchmarking. _Biogeosciences_ 17, 1293-1308. https://doi.org/10.5194/bg-17-1293-2020
 - Wieder WR, MD Hartman, B Sulman, CD Koven, MA Bradford. (2019). Arctic systems could drive global losses or gains in soil carbon under climate change. _Geophysical Research Letters_, 46, 14486-14495. https://doi.org/10.1029/2019GL085543.
 - Wieder WR, MD Hartman, B Sulman, YP Wang, CD Koven, GB Bonan (2018). Carbon cycle confidence and uncertainty: exploring variation among soil biogeochemical models. _Global Change Biology_, 24, 1563-1579 https://doi.org/10.1111/gcb.13979.
+
+**Denotes graduate student authors**
