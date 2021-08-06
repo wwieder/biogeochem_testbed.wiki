@@ -1,0 +1,2 @@
+- Will Wieder - CU Boulder & NCAR,  MIMICS and Testbed developer, soil modeling cheerleader.
+- add more, but it would be nice to have photos, email addresses, etc. (more like a lab web site).
