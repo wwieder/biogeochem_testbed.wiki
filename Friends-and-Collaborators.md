@@ -2,6 +2,7 @@
 - **Katerina Georgiou**, Lawrence Livermore National Lab, Analyzing testbed output, machine learning
 - **Stuart Grandy**, University of New Hampshire, MIMICS developer
 - **Melannie Hartman**, Colorado State University & NCAR testbed developer
+- **Gretchen Keppel-Aleks** University of Michigan, Observational constraints in MIMICS
 - **Sam Levis**, Levis Consulting, Developing vertically resolved MIMICS in CLM
 - **Emily Kyker-Snowman** University of New Hampshire, MIMICS C-N Developer 
 - **Dan Muccio** University of Michigan, SIF GPP in the testbed
