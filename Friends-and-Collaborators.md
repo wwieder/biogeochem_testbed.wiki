@@ -1,3 +1,5 @@
+- **Elin Aas**, University of Oslo, MIMICS+ for high latitude systems
+- **Ben Bond-Lamberty**, Pacific North West National Lab, soil respiration database
 - **Brooke Eastman**, University of West Virginia, Testbed at Fernow Experimental Forest
 - **Katerina Georgiou**, Lawrence Livermore National Lab, Analyzing testbed output, machine learning
 - **Stuart Grandy**, University of New Hampshire, MIMICS developer
