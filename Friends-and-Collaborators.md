@@ -8,6 +8,7 @@
 - **Sam Levis**, Levis Consulting, Developing vertically resolved MIMICS in CLM
 - **Emily Kyker-Snowman** University of New Hampshire, MIMICS C-N Developer 
 - **Dan Muccio** University of Michigan, SIF GPP in the testbed
+- **Alex Polussa** Yale University, moisture and site controls over heterotrophic respiration.
 - **Derek Pierson** Idaho State University, MIMICS at the Reynolds Creek CZO with MC parameter estimation.
 - **Kaveh Siah**, University of New Hampshire, MIMICS in permafrost
 - **Ben Sulman** Oak Ridge National Lab, CORPSE Developer
