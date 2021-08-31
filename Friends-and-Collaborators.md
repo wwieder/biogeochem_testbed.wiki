@@ -5,8 +5,8 @@
 - **Stuart Grandy**, University of New Hampshire, MIMICS developer
 - **Melannie Hartman**, Colorado State University & NCAR testbed developer
 - **Gretchen Keppel-Aleks** University of Michigan, Observational constraints and inputs
-- **Sam Levis**, Levis Consulting, Developing vertically resolved MIMICS in CLM
 - **Emily Kyker-Snowman** University of New Hampshire, MIMICS C-N Developer 
+- **Sam Levis**, Levis Consulting, Developing vertically resolved MIMICS in CLM
 - **Dan Muccio** University of Michigan, SIF GPP in the testbed
 - **Alex Polussa** Yale University, moisture and site controls over heterotrophic respiration.
 - **Derek Pierson** Idaho State University, MIMICS at the Reynolds Creek CZO with MC parameter estimation.
