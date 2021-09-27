@@ -7,7 +7,7 @@
 - MIMICS+ extending the model with additional functional groups to high latitude systems
 
 ### Will Wieder (if time):
-- The landscape of MIMICS now & moving forward.
+- [The landscape of MIMICS now & moving forward](https://docs.google.com/presentation/d/1KkmG3s15gZjAsxb4gbHqy5bwrA0m3wgkzHp-5N5xNco/edit?usp=sharing).
 
 
 # Aug 31, 2021
