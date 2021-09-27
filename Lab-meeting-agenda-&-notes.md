@@ -10,4 +10,10 @@
 - The landscape of MIMICS now & moving forward.
 
 
-# Aug 
+# Aug 31, 2021
+## Inaugural meeting where:
+- Introduced ourselves
+- Decided to start a slack channel
+- Agreed to keep meeting
+  - On a monthly basis for now (last Tues of the month)
+  - Starting with brief (10 minute) presentations on current research activities 
