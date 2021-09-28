@@ -1,7 +1,7 @@
 # Sept 28, 2021
 ## 'Research updates'
 ### Derek Pierson: 
-- Tools for parameter estimation and soil C mapping: examples at the Reynolds Creek CZO
+- [Tools for parameter estimation and soil C mapping: examples at the Reynolds Creek CZO](https://docs.google.com/presentation/d/1ObxE8UhaOKxvFlqbxGf_d4Sr8uG72Ghwteot6ZXn5eg/edit?usp=sharing)
 
 ### Elin Ristorp Aas: 
 - MIMICS+ extending the model with additional functional groups to high latitude systems
