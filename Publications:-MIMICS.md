@@ -1,5 +1,8 @@
 ## MIMICS
 ![From Emily's MIMICS C-N paper](https://gmd.copernicus.org/articles/13/4413/2020/gmd-13-4413-2020-avatar-web.png)
+- Pierson D, KA Lohse, WR Wieder, NR Patton, J Facer, M-A de Graaff, K Georgiou, MS Seyfried, G
+Flerchinger, R Will (2022) Optimizing process-based models to predict current and future soil organic
+carbon stocks at high-resolution. _Scientific Reports_ 12, 10824. https://doi.org/10.1038/s41598-022-14224-8.
 - Wang, Y.-P., Zhang, H., Ciais, P., Goll, D., Huang, Y., Wood, J. D., et al. (2021). Microbial activity and root carbon inputs are more important than soil carbon diffusion in simulating soil carbon profiles. _Journal of Geophysical Research: Biogeosciences_, 126, e2020JG006205. https://doi.org/10.1029/2020JG006205
 - **Kyker-Snowman E**, WR Wieder, SD Frey, AS Grandy (2020). Stoichiometrically coupled carbon and nitrogen cycling in the MIcrobial-MIneral Carbon Stabilization model version 1.0 (MIMICS-CN v1.0). _Geoscientific Model Development_, 13(9), 4413-4434. https://doi.org/10.5194/gmd-13-4413-2020
 - Zhang H, DS Goll, YP Wang, P Ciais, WR Wieder, et al. (2020). Microbial dynamics and soil physicochemical properties explain large scale variations in soil organic carbon. _Global Change Biology_, 26, 2668-2685 https://doi.org/10.1111/gcb.14994.
