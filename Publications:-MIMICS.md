@@ -1,5 +1,8 @@
 ## MIMICS
 ![From Emily's MIMICS C-N paper](https://gmd.copernicus.org/articles/13/4413/2020/gmd-13-4413-2020-avatar-web.png)
+- Rocci KS, D Pierson, FV Jevon, **A Polussa**, AM Oliverio, MA Bradford, PB Reich, WR Wieder (2025). Integrating microbial community data into an ecosystem-scale model to predict litter decomposition in the face of climate change Global Change Biology 31(7), e70352. [doi:10.1111/gcb.70352](https://onlinelibrary.wiley.com/doi/10.1111/gcb.70352).
+- Wieder WR, M Hartman, E Kyker-Snowman, B Eastman, K Georgiou, D Pierson, K Rocci, AS Grandy (2024). Simulating Global Terrestrial Carbon and Nitrogen Biogeochemical Cycles with Implicit and Explicit Representations of Soil Microbial Activity. Journal of Advances in Modeling Earth Systems, 16(6), e2023MS004156. doi:[10.1029/2023ms004156](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2023MS004156).
+- **Eastman, BA**, WR Wieder, MD Hartman, ER Brzostek, and WT Peterjohn (2024). Can models adequately reflect how long-term nitrogen enrichment alters the forest soil carbon cycle? Biogeosciences, 21, 201–221, [doi:10.5194/bg-21-201-2024](https://doi.org/10.5194/bg-21-201-2024)
 - Pierson D, KA Lohse, WR Wieder, NR Patton, J Facer, M-A de Graaff, K Georgiou, MS Seyfried, G
 Flerchinger, R Will (2022) Optimizing process-based models to predict current and future soil organic
 carbon stocks at high-resolution. _Scientific Reports_ 12, 10824. https://doi.org/10.1038/s41598-022-14224-8.
